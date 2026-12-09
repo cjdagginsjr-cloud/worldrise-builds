@@ -2,7 +2,7 @@
 
 A civilization sandbox you can follow from orbit down to a single settlement. Watch people find shelter, weather storms, and build towns that can grow into cities.
 
-This repository is the Windows update channel. The first public build is planned for **4.0.0**. There are no downloads here yet.
+Worldrise is in development for Windows. **4.0.0** is the planned full release. Development screenshots can show work that isn't in the playtest yet.
 
 ## From the game
 
@@ -14,3 +14,11 @@ This repository is the Windows update channel. The first public build is planned
 
 ![Skyscrapers and streets in a late-game district](screenshots/city-district.jpg)
 *A late-game city district, captured in a development build.*
+
+## In development: regional houses
+
+![Snow-block shelter, rib-and-sod house, desert earthen home, and raised river house](screenshots/regional-homes.jpg)
+*Four different home designs in the development build. Each is shaped by its climate and building materials.*
+
+![Villagers placing roof panels, ribs, blocks, and wall pieces](screenshots/construction-crew.jpg)
+*The actual building animation: villagers carry parts into place as the structure goes up.*
