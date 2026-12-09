@@ -4,6 +4,10 @@ A civilization sandbox you can follow from orbit down to a single settlement. Wa
 
 Worldrise is in development for Windows. **4.0.0** is the planned full release. Development screenshots can show work that isn't in the playtest yet.
 
+## Windows playtest
+
+**[Download Worldrise 3.8.2 + Launcher 1.1.3](https://github.com/cjdagginsjr-cloud/worldrise-builds/releases/tag/v3.8.2-playtest-launcher-1.1.3).** Under Assets, download the playtest ZIP, extract it, and open `WorldriseLauncher.exe`. This is a manual download, not the automatic update feed. The in-development features below are not included.
+
 ## From the game
 
 ![Clouds and continents seen from orbit](screenshots/orbit.jpg)
